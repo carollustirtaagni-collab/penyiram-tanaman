@@ -1,0 +1,12 @@
+# build & IDE
+build/
+*.bin
+*.elf
+*.hex
+.vscode/
+# rahasia
+secrets.h
+.env
+# OS / Office lock
+Thumbs.db
+~$*
